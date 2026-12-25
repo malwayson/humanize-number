@@ -1,4 +1,4 @@
-import { CacheOptions } from "../types";
+import { CacheOptions } from "../types/index.js";
 
 /**
  * LRU (Least Recently Used) Cache implementation

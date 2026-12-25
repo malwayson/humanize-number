@@ -1,26 +1,26 @@
-import { LocaleCode, LocaleConfig } from "../types";
+import { LocaleCode, LocaleConfig } from "../types/index.js";
 
 // Re-export individual locales for tree-shaking
-export { deDE } from "./de-DE";
-export { enGB } from "./en-GB";
-export { enUS } from "./en-US";
-export { esES } from "./es-ES";
-export { frFR } from "./fr-FR";
-export { jaJP } from "./ja-JP";
-export { ptBR } from "./pt-BR";
-export { ruRU } from "./ru-RU";
-export { zhCN } from "./zh-CN";
+export { deDE } from "./de-DE.js";
+export { enGB } from "./en-GB.js";
+export { enUS } from "./en-US.js";
+export { esES } from "./es-ES.js";
+export { frFR } from "./fr-FR.js";
+export { jaJP } from "./ja-JP.js";
+export { ptBR } from "./pt-BR.js";
+export { ruRU } from "./ru-RU.js";
+export { zhCN } from "./zh-CN.js";
 
 // Import for locales object
-import deDELocale from "./de-DE";
-import enGBLocale from "./en-GB";
-import enUSLocale from "./en-US";
-import esESLocale from "./es-ES";
-import frFRLocale from "./fr-FR";
-import jaJPLocale from "./ja-JP";
-import ptBRLocale from "./pt-BR";
-import ruRULocale from "./ru-RU";
-import zhCNLocale from "./zh-CN";
+import deDELocale from "./de-DE.js";
+import enGBLocale from "./en-GB.js";
+import enUSLocale from "./en-US.js";
+import esESLocale from "./es-ES.js";
+import frFRLocale from "./fr-FR.js";
+import jaJPLocale from "./ja-JP.js";
+import ptBRLocale from "./pt-BR.js";
+import ruRULocale from "./ru-RU.js";
+import zhCNLocale from "./zh-CN.js";
 
 /**
  * Locale registry

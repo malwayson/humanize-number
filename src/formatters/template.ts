@@ -1,5 +1,5 @@
-import { FormatMethod, HumanizeOptions, TemplateOptions } from "../types";
-import { humanizeNumber } from "./index";
+import { FormatMethod, HumanizeOptions, TemplateOptions } from "../types/index.js";
+import { humanizeNumber } from "./index.js";
 
 /**
  * Format a template string with multiple values
