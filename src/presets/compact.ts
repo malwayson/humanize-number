@@ -1,4 +1,4 @@
-import { HumanizeOptions } from "../types";
+import { HumanizeOptions } from "../types/index.js";
 
 export const compact: HumanizeOptions = {
   precision: 0,

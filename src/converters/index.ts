@@ -1,4 +1,4 @@
-import { TemperatureScale, UnitSystem } from "../types";
+import { TemperatureScale, UnitSystem } from "../types/index.js";
 
 /**
  * Convert weight between unit systems

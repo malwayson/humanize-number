@@ -1,26 +1,26 @@
-import { HumanizeOptions } from "../types";
+import { HumanizeOptions } from "../types/index.js";
 
 // Re-export individual presets for tree-shaking
-export { approximate } from "./approximate";
-export { compact } from "./compact";
-export { detailed } from "./detailed";
-export { financial } from "./financial";
-export { imperial } from "./imperial";
-export { metric } from "./metric";
-export { minimal } from "./minimal";
-export { scientific } from "./scientific";
-export { verbose } from "./verbose";
+export { approximate } from "./approximate.js";
+export { compact } from "./compact.js";
+export { detailed } from "./detailed.js";
+export { financial } from "./financial.js";
+export { imperial } from "./imperial.js";
+export { metric } from "./metric.js";
+export { minimal } from "./minimal.js";
+export { scientific } from "./scientific.js";
+export { verbose } from "./verbose.js";
 
 // Import for presets object
-import approximatePreset from "./approximate";
-import compactPreset from "./compact";
-import detailedPreset from "./detailed";
-import financialPreset from "./financial";
-import imperialPreset from "./imperial";
-import metricPreset from "./metric";
-import minimalPreset from "./minimal";
-import scientificPreset from "./scientific";
-import verbosePreset from "./verbose";
+import approximatePreset from "./approximate.js";
+import compactPreset from "./compact.js";
+import detailedPreset from "./detailed.js";
+import financialPreset from "./financial.js";
+import imperialPreset from "./imperial.js";
+import metricPreset from "./metric.js";
+import minimalPreset from "./minimal.js";
+import scientificPreset from "./scientific.js";
+import verbosePreset from "./verbose.js";
 
 /**
  * Collection of all presets

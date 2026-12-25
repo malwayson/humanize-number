@@ -1,4 +1,4 @@
-import { LocaleConfig } from "../types";
+import { LocaleConfig } from "../types/index.js";
 
 export const ptBR: LocaleConfig = {
   code: "pt-BR",

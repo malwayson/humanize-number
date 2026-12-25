@@ -1,4 +1,4 @@
-import { LocaleCode, RelativeTimeOptions } from "../types";
+import { LocaleCode, RelativeTimeOptions } from "../types/index.js";
 
 /**
  * Default relative time configuration

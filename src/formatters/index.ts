@@ -1,11 +1,11 @@
-import { convertTemperature } from "../converters";
+import { convertTemperature } from "../converters/index.js";
 import {
   FormatMethod,
   HumanizeOptions,
   TemperatureScale,
   UnitSystem,
-} from "../types";
-import { UNITS } from "../units";
+} from "../types/index.js";
+import { UNITS } from "../units/index.js";
 import {
   addThousandsDelimiter,
   applyCase,
@@ -13,7 +13,7 @@ import {
   formatWithPrecision,
   toScientificNotation,
   validateNumber,
-} from "../utils";
+} from "../utils/index.js";
 
 /**
  * Main humanize function - converts a number to human-readable format

@@ -1,4 +1,4 @@
-import { ValidationResult } from "../types";
+import { ValidationResult } from "../types/index.js";
 
 /**
  * Validate if a value is a valid number

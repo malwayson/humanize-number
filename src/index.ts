@@ -1,8 +1,8 @@
 // Export types
-export * from "./types";
+export * from "./types/index.js";
 
 // Export main formatter
-export { humanizeNumber } from "./formatters";
+export { humanizeNumber } from "./formatters/index.js";
 
 // Export converters
 export {
@@ -12,13 +12,13 @@ export {
   convertUnits,
   convertVolume,
   convertWeight,
-} from "./converters";
+} from "./converters/index.js";
 
 // Export presets
-export { getPreset, presets } from "./presets";
+export { getPreset, presets } from "./presets/index.js";
 
 // Export locale support
-export { getLocale, locales, registerLocale } from "./locales";
+export { getLocale, locales, registerLocale } from "./locales/index.js";
 
 // Export utils
 export {
@@ -26,31 +26,31 @@ export {
   memoize,
   toScientificNotation,
   validateNumber,
-} from "./utils";
+} from "./utils/index.js";
 
 // Export v3.0 utilities
-export { compareValues, humanizeDiff } from "./formatters/diff";
-export { humanizeFraction, parseFraction } from "./formatters/fraction";
+export { compareValues, humanizeDiff } from "./formatters/diff.js";
+export { humanizeFraction, parseFraction } from "./formatters/fraction.js";
 export {
   humanizeRelativeTime,
   timeAgo,
   timeUntil,
-} from "./formatters/relative-time";
+} from "./formatters/relative-time.js";
 export {
   formatKeyValue,
   formatList,
   formatTableRow,
   formatTemplate,
-} from "./formatters/template";
-export { globalCache, LRUCache } from "./utils/cache";
+} from "./formatters/template.js";
+export { globalCache, LRUCache } from "./utils/cache.js";
 
 // Export units
-export { UNITS } from "./units";
+export { UNITS } from "./units/index.js";
 
 // Shorthand functions
-import { humanizeNumber } from "./formatters";
-import { HumanizeOptions } from "./types";
-import { UNITS } from "./units";
+import { humanizeNumber } from "./formatters/index.js";
+import { HumanizeOptions } from "./types/index.js";
+import { UNITS } from "./units/index.js";
 
 export function humanizeData(value: number, options?: HumanizeOptions): string {
   return humanizeNumber(value, "data", options);

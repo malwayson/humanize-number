@@ -1,4 +1,4 @@
-import { FractionOptions } from "../types";
+import { FractionOptions } from "../types/index.js";
 
 /**
  * Unicode fraction characters

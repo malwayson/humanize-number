@@ -1,5 +1,5 @@
-import { FormatMethod, HumanizeOptions, ValueDiff } from "../types";
-import { humanizeNumber } from "./index";
+import { FormatMethod, HumanizeOptions, ValueDiff } from "../types/index.js";
+import { humanizeNumber } from "./index.js";
 
 /**
  * Calculate and humanize the difference between two values
